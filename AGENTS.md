@@ -7,6 +7,8 @@ This public repository serves https://fractisi.com via GitHub Pages from the roo
 ## Start here
 
 - `index.html`: homepage, research directions, evidence practice, historical entry point and contact.
+- `assets/site.css`, `assets/catalog.js`: shared styles and progressively enhanced filtering.
+- `tools/check_site.py`, `tests/catalog.test.cjs`: offline structural and filter regression tests. Run `python3 tools/check_site.py && node tests/catalog.test.cjs` before a PR.
 - `fractiai.html`: dedicated historical index, thematic pathways and searchable source links. The original upstream repositories remain authoritative.
 - [FractiSI/FractiSI](https://github.com/FractiSI/FractiSI): public work-order and coordination queue.
 - [FractiAI source repositories](https://github.com/FractiAI): read-only historical provenance.
