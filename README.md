@@ -11,6 +11,7 @@ Official 2027 research presence at https://fractisi.com. Static HTML, CSS, and J
 | assets/site.css | Shared design system and responsive styles |
 | assets/catalog.js | Progressive search and category filtering |
 | tests/catalog.test.cjs | Dependency-free filter regression tests |
+| tests/rendered_site.py | Real Chrome viewport, keyboard, filter, and no-JS QA |
 | tools/check_site.py | Deterministic offline structural and provenance checks |
 | AGENTS.md | Agent workflow, research and publishing standards |
 | CNAME | Custom domain; do not modify independently |
@@ -23,6 +24,8 @@ node --check assets/catalog.js
 node tests/catalog.test.cjs
 python3 -m http.server 8000
 ```
+
+When Chrome and ChromeDriver are installed, run `python3 tests/rendered_site.py` for six real viewport tests and a no-JavaScript check. CI runs this on a pinned Ubuntu runner and retains screenshots for 7 days.
 
 Open localhost:8000/ and /fractiai.html; check responsive widths, keyboard navigation and search/filter behavior. Static HTML remains usable without JavaScript. See [website work order](https://github.com/FractiSI/FractiSI/issues/2).
 
